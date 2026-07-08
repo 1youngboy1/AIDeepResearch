@@ -1,0 +1,22 @@
+# CODEOWNERS — 自动指定 Reviewer
+# 每行格式: <pattern>  <owner1> <owner2> ...
+# 改这个文件后,GitHub 自动在 PR 里 @ 这些人
+
+# 默认 owner(所有文件)
+*       @<your-username>
+
+# 后端核心
+/backend/src/agent/graph.py        @<your-username>
+/backend/src/agent/task_queue.py   @<your-username>
+/backend/src/agent/prompts.py      @<your-username>
+
+# 前端核心
+/frontend/src/lib/useResearchStream.ts   @<your-username>
+/frontend/src/App.tsx                    @<your-username>
+/frontend/vite.config.ts                 @<your-username>
+
+# 配置
+/backend/run_backend.bat           @<your-username>
+/frontend/run_frontend.bat         @<your-username>
+/.github/                          @<your-username>
+/SECURITY.md                       @<your-username>
